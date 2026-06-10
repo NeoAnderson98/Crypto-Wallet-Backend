@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "CryptoWalletApi.Controllers.TransactionsController",
+    "Method": "GetAll",
+    "RelativePath": "Transactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CryptoWalletApi.Controllers.TransactionsController",
+    "Method": "Create",
+    "RelativePath": "Transactions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CryptoWalletApi.Controllers.TransactionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
