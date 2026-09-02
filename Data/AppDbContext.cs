@@ -10,6 +10,7 @@ namespace CryptoWalletApi.Data
         {
         }
         public DbSet<CryptoTransaction> Transactions { get; set; }
+        public DbSet<Client> Clients { get; set; }
 
     }
 }

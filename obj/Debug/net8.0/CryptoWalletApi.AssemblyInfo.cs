@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CryptoWalletApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0f5a7b5c4bbf427ea952bc8f84416ffec94fca9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19183b258689ee469c75f2ec1ac00545ab0a6eff")]
 [assembly: System.Reflection.AssemblyProductAttribute("CryptoWalletApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CryptoWalletApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
